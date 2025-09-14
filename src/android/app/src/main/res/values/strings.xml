@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Krish</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_schemes">Schemes</string>
+    <string name="nav_news">News</string>
+    
+    <!-- Home Page -->
+    <string name="welcome_title">Welcome back, Farmer!</string>
+    <string name="welcome_subtitle">How can Smart Krish help you today?</string>
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="recent_activities_title">Recent Activities</string>
+    
+    <!-- Schemes Page -->
+    <string name="schemes_title">Government Schemes</string>
+    <string name="schemes_subtitle">Explore various government schemes available for farmers</string>
+    <string name="search_schemes_hint">Search schemes...</string>
+    
+    <!-- News Page -->
+    <string name="current_weather">Current Weather</string>
+    <string name="latest_news_title">Latest Agricultural News</string>
+    
+    <!-- AI Assistant -->
+    <string name="ai_assistant_title">Smart Krish AI</string>
+    <string name="ai_welcome_message">Hi! I\'m Smart Krish AI. How can I help you today?</string>
+    <string name="start_listening">Start Listening</string>
+    <string name="stop_listening">Stop Listening</string>
+    <string name="end_session">End Session</string>
+    <string name="ai_listening">I\'m listening... Ask me anything about farming!</string>
+    <string name="tap_to_speak">Tap the microphone to start speaking</string>
+    <string name="audio_muted">Audio muted</string>
+    <string name="audio_enabled">Audio enabled</string>
+    
+    <!-- Content Descriptions -->
+    <string name="notifications">Notifications</string>
+    <string name="user_profile">User Profile</string>
+    <string name="ai_assistant">AI Assistant</string>
+    <string name="camera">Camera</string>
+    <string name="message">Message</string>
+    <string name="mute">Mute</string>
+    <string name="microphone">Microphone</string>
+    
+    <!-- Quick Actions -->
+    <string name="weather_action">Weather</string>
+    <string name="weather_description">Check current weather</string>
+    <string name="schemes_action">Schemes</string>
+    <string name="schemes_description">Government schemes</string>
+    <string name="market_action">Market</string>
+    <string name="market_description">Crop prices</string>
+    <string name="tips_action">Tips</string>
+    <string name="tips_description">Farming tips</string>
+    
+    <!-- Permissions -->
+    <string name="location_permission_required">Location permission is required to show weather information</string>
+    <string name="microphone_permission_required">Microphone permission is required for voice assistant</string>
+    
+    <!-- Common -->
+    <string name="learn_more">Learn More</string>
+    <string name="apply_now">Apply Now</string>
+    <string name="read_full_article">Read Full Article</string>
+    <string name="coming_soon">Coming soon...</string>
+</resources>
